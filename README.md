@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero-banner.png" width="100%" alt="HG — Hamed Gamal | المهندس حامد جمال" />
+  <img src="assets/hero-banner.jpeg" width="100%" alt="HG — Hamed Gamal | المهندس حامد جمال" />
 </div>
 
 <h1 align="center">Hamed Gamal | حامد جمال</h1>
@@ -27,8 +27,8 @@ hamed = {
     "name": "Hamed Gamal",
     "location": "Cairo, Egypt",
     "education": "Data Science · Egyptian Russian University",
-    "work": ["Data Analysis", "Data Science"],
-    "interests": ["Machine Learning", "Computer Vision", "Big Data"],
+    "work": ["Data Scientist", "Data Analytics"],
+    "interests": ["Machine Learning", "Deep Learning", "Big Data"],
 }
 ```
 
@@ -40,7 +40,7 @@ hamed = {
   <tr>
     <td width="25%" align="center" valign="top">
       <a href="https://hamedgamal.vercel.app"><img src="assets/project-card-portfolio.png" width="100%" alt="Hamed Gamal Portfolio" /></a><br/>
-      <sub><a href="https://hamedgamal.vercel.app">Live Preview</a> · <a href="https://github.com/hamed-gamall/Hamed-Gamal-Portfolio">Source Code</a></sub>
+      <sub><a href="https://hamedgamal.vercel.app">Live Preview</a></sub>
     </td>
     <td width="25%" align="center" valign="top">
       <a href="https://github.com/hamed-gamall/Sales-Forecasting-and-Optimization"><img src="assets/project-card-forecasting.png" width="100%" alt="Sales Forecasting and Optimization" /></a><br/>
@@ -98,5 +98,5 @@ Interested in data analysis, data science, or a potential collaboration? You can
   <a href="https://www.instagram.com/hamed__gamal"><img src="assets/btn-instagram.png" width="23%" alt="Instagram profile" /></a>
 
   <br/><br/>
-  <sub>Hamed Gamal · حامد جمال · Data Science × Data Analysis</sub>
+  <sub>Hamed Gamal · حامد جمال · Data Scientist × Data Analytics </sub>
 </div>
