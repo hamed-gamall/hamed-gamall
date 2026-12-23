@@ -5,7 +5,7 @@
 <h1 align="center">Hamed Gamal | حامد جمال</h1>
 
 <p align="center">
-  <strong>Data Scientist · Data Analyst · Machine Learning</strong><br/>
+  <strong>Data Scientist · Data Analytics · Machine Learning</strong><br/>
   Data Science Graduate — Egyptian Russian University · Cairo, Egypt
 </p>
 
