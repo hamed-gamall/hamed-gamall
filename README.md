@@ -1,61 +1,102 @@
-<h1 align="center">Hi 👋, I'm Hamed Gamal</h1>
-<h3 align="center">Data Scientist | Data Analyst | Machine Learning</h3>
+<div align="center">
+  <img src="assets/hero-banner.png" width="100%" alt="HG — Hamed Gamal | المهندس حامد جمال" />
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hamed-gamall&label=Profile%20views&color=0e75b6&style=flat" alt="hamed-gamall" /> </p>
+<h1 align="center">Hamed Gamal | حامد جمال</h1>
 
-<p align="center"> 
-    <img src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif?raw=true" alt="animated-image" style="width: auto; height: 400px;" />
+<p align="center">
+  <strong>Data Scientist · Data Analyst · Machine Learning</strong><br/>
+  Data Science Graduate — Egyptian Russian University · Cairo, Egypt
 </p>
 
-- 🌱 I’m currently learning **Data Science & Ai & ML**
-
-- 👯 I’m looking to collaborate on **high-impact data science and machine learning projects that solve real-world problems.**
-
-- 📫 How to reach me **hamd.gamall@gmail.com**
-
-- ⚡ Fun fact **I love trav. & foot.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hamed-gamal-13711a2b9" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hamed-gamal-13711a2b9" height="30" width="40" />
-</a>
-<a href="https://www.kaggle.com/hamedgamalayed" target="blank">
-    <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/kaggle.svg" alt="kaggle" height="30" width="40" />
-</a>    
+<p align="center">
+  <a href="https://hamedgamal.vercel.app"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/hamed-gamall"><strong>LinkedIn</strong></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a>
-  <a href="https://github.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" alt="github" width="40" height="40"/> 
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> 
-    <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> 
-  </a> 
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-  </a>
-</p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hamed-gamall&show_icons=true&locale=en" alt="hamed-gamall" /></p>
+## 👨‍💻 About Me | نبذة عني
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hamed-gamall" alt="hamed-gamall" /></p>
+I turn raw data into **clear insights, useful visualizations, and predictive models**. I studied Data Science at the Faculty of Artificial Intelligence, Egyptian Russian University, and work mainly with **Python and SQL**.
+
+أنا **حامد جمال**، درست علوم البيانات بكلية الذكاء الاصطناعي في الجامعة المصرية الروسية. أهتم بتحليل البيانات وتصويرها وبناء نماذج التعلّم الآلي.
+
+```python
+hamed = {
+    "name": "Hamed Gamal",
+    "location": "Cairo, Egypt",
+    "education": "Data Science · Egyptian Russian University",
+    "work": ["Data Analysis", "Data Science"],
+    "interests": ["Machine Learning", "Computer Vision", "Big Data"],
+}
+```
+
+---
+
+## 🚀 Selected Projects | مشاريعي
+
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <a href="https://hamedgamal.vercel.app"><img src="assets/project-card-portfolio.png" width="100%" alt="Hamed Gamal Portfolio" /></a><br/>
+      <sub><a href="https://hamedgamal.vercel.app">Live Preview</a> · <a href="https://github.com/hamed-gamall/Hamed-Gamal-Portfolio">Source Code</a></sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://github.com/hamed-gamall/Sales-Forecasting-and-Optimization"><img src="assets/project-card-forecasting.png" width="100%" alt="Sales Forecasting and Optimization" /></a><br/>
+      <sub><a href="https://github.com/hamed-gamall/Sales-Forecasting-and-Optimization">Source Code</a></sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://github.com/hamed-gamall/Heart-Disease-Predictor"><img src="assets/project-card-heart.png" width="100%" alt="Heart Disease Predictor" /></a><br/>
+      <sub><a href="https://github.com/hamed-gamall/Heart-Disease-Predictor">Source Code</a></sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://smartscurb.vercel.app/"><img src="assets/project-card-smartscrub.png" width="100%" alt="SmartScrub" /></a><br/>
+      <sub><a href="https://smartscurb.vercel.app/">Live Preview</a></sub>
+    </td>
+  </tr>
+</table>
+
+<sub>On narrower screens, scroll the project row horizontally if needed.</sub>
+
+**More explorations:** [More work](https://hamedgamal.vercel.app/#projects) · [All public repositories](https://github.com/hamed-gamall?tab=repositories)
+
+---
+
+## 🧰 Tech Toolbox | الأدوات والتقنيات
+
+<div align="center">
+  <img src="assets/technology-toolbox.png" width="100%" alt="Python, MySQL, Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, OpenCV, Power BI, Plotly, Spark and Git" />
+</div>
+
+**Languages & Databases:** Python · SQL · PL/SQL · MySQL · SQL Server · Oracle  
+**Analysis & Visualization:** Pandas · NumPy · Matplotlib · Seaborn · Power BI · Plotly · Streamlit · Dash  
+**Machine & Deep Learning:** Scikit-learn · XGBoost · CatBoost · TensorFlow · PyTorch · OpenCV  
+**Big Data & Tools:** Hadoop · Spark · Kafka · Hive · Git · Jupyter · Google Colab
+
+*I choose tools based on what each project needs; this is a toolbox, not a proficiency ranking.*
+
+---
+
+## ✨ Highlights & Current Focus | أبرز الأعمال والاهتمامات
+
+- 📈 **Forecasting:** An end-to-end retail forecasting pipeline reaching R² = 0.96.
+- ❤️ **Healthcare ML:** Early heart-disease risk detection with ROC-AUC 0.93.
+- 👁️ **Computer vision:** Datasets and ~1M augmented images for an autonomous wheelchair project.
+- 🗄️ **Big data:** NTI training in Hadoop, Spark, Flink, Kafka, Hive and HBase.
+
+---
+
+## 🤝 Let's Connect | تواصل معي
+
+Interested in data analysis, data science, or a potential collaboration? You can reach me here.
+
+<div align="center">
+  <a href="https://hamedgamal.vercel.app"><img src="assets/btn-portfolio.png" width="23%" alt="Portfolio website" /></a>
+  <a href="https://www.linkedin.com/in/hamed-gamall"><img src="assets/btn-linkedin.png" width="23%" alt="LinkedIn profile" /></a>
+  <a href="mailto:hamedgamalayid@gmail.com"><img src="assets/btn-email.png" width="23%" alt="Contact via email" /></a>
+  <a href="https://www.instagram.com/hamed__gamal"><img src="assets/btn-instagram.png" width="23%" alt="Instagram profile" /></a>
+
+  <br/><br/>
+  <sub>Hamed Gamal · حامد جمال · Data Science × Data Analysis</sub>
+</div>
